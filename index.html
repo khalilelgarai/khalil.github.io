@@ -1,23 +1,183 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      color: #38bdf8;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #cbd5e1;
+    }
+
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: black;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+      margin-top: 40px;
+    }
+
+    .highlight {
+      color: #38bdf8;
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Hello, I'm Jojo 👋</h1>
-    <p>AI Engineering Student</p>
 
-    <h2>Projects</h2>
-    <ul>
-        <li>Self-driving simulation using CARLA</li>
-        <li>ESP32 smart glasses for Alzheimer</li>
-        <li>City mobile app (Flutter)</li>
-    </ul>
+  <!-- HEADER -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
+  <!-- HERO -->
+  <div class="hero">
+    <h2>Hi, I'm <span class="highlight">Your Name</span></h2>
+    <p>AI Engineering Student | Developer | Problem Solver</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      I am an AI engineering student passionate about machine learning, computer vision, and real-world problem solving.
+      I enjoy building projects that combine AI and software engineering.
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
     <h2>Skills</h2>
-    <p>Python, AI, Flutter, Unity, Blender</p>
+    <div class="grid">
+      <div class="card">Python</div>
+      <div class="card">Machine Learning</div>
+      <div class="card">Deep Learning</div>
+      <div class="card">Computer Vision</div>
+      <div class="card">HTML / CSS</div>
+      <div class="card">CARLA Simulator</div>
+    </div>
+  </section>
 
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Autonomous Driving AI</h3>
+      <p>Built a self-driving model using CARLA simulator and deep learning.</p>
+    </div>
+
+    <div class="card">
+      <h3>Face Recognition Glasses</h3>
+      <p>Smart glasses that detect faces and announce names using AI + camera.</p>
+    </div>
+
+    <div class="card">
+      <h3>Data Analysis Dashboard</h3>
+      <p>Interactive dashboard for analyzing datasets using Python.</p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
     <h2>Contact</h2>
-    <p>Email: your@email.com</p>
+    <div class="card">
+      Email: yourname@email.com <br/>
+      LinkedIn: linkedin.com/in/yourprofile <br/>
+      GitHub: github.com/yourusername
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 My Portfolio | Built with HTML & CSS</p>
+  </footer>
+
 </body>
 </html>
